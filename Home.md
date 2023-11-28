@@ -1,0 +1,1 @@
+Welcome to the Entreprenuerism_Ethics_Project_by_Group1_CS_230 wiki!
